@@ -1,0 +1,5 @@
+google-genai
+deepgram-sdk
+pyserial
+bleak
+sounddevice

@@ -1,0 +1,46 @@
+# Secrets / API keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Build artefacts
+build/
+dist/
+
+# Project-local logs / debug dumps
+*.log
+debug-*.log
+
+# Arduino IDE build outputs
+*.elf
+*.bin
+*.map
+*.hex
+
+# Windows clutter from accidental copies
+*- Copy/
+*- Copy.*
